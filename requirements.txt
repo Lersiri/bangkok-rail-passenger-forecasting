@@ -1,0 +1,11 @@
+pandas
+numpy
+scikit-learn
+statsmodels
+pmdarima
+xgboost
+tensorflow
+matplotlib
+seaborn
+openpyxl
+optuna
